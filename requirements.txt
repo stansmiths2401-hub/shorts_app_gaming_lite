@@ -1,0 +1,5 @@
+streamlit
+pandas
+yt-dlp
+youtube-transcript-api
+google-genai
